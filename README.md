@@ -1,4 +1,4 @@
-**Sales and Customer Dashbord using Tableau**
+****Sales and Customer Dashbord using Tableau****
 
 This project Focuses on learning and applying Tableau to Analyse and visualize sales and customer performance 
 using Interactive Dashbord.
